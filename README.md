@@ -29,9 +29,16 @@ Quick start for running and evaluating the project from this root folder.
 - `check_model.py`: quick model/scaler info.
 - `Rice leaf disease detection/rice_disease_detector/`: main app, model, and training code.
 
-## Data
-Place images under `Rice leaf disease detection/Rice Leaf Disease Images/` with class folders:
-`Bacterialblight`, `Blast`, `Brownspot`, `Tungro`, `Healthy`.
+## Dataset
+**Note:** The dataset is not included in this repository due to its size (~200MB).
+
+The dataset was collected from Kaggle and should be placed under `Rice leaf disease detection/Rice Leaf Disease Images/` with the following class folders:
+- `Bacterialblight`
+- `Blast`
+- `Brownspot`
+- `Tungro`
+
+You can download similar rice leaf disease datasets from Kaggle.
 
 ## Troubleshooting
 - If you see module errors inside a venv, either activate the venv and reinstall requirements, or run with the system Python shown above.
